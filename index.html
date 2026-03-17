@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Recipe Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>🍴 Recipe Finder</h1>
+        <p>Find your favorite recipes easily</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Recipes</a>
+        <a href="#">Favorites</a>
+    </nav>
+
+    <!-- SEARCH SECTION -->
+    <section id="search-section">
+        <h2>Search Recipes</h2>
+
+        <input type="text" id="searchInput" placeholder="Enter ingredient or category">
+
+        <button onclick="searchRecipes()">Search</button>
+
+        <!-- Category Filters -->
+        <div>
+            <label><input type="checkbox" value="Breakfast" class="category"> Breakfast</label>
+            <label><input type="checkbox" value="Lunch" class="category"> Lunch</label>
+            <label><input type="checkbox" value="Dessert" class="category"> Dessert</label>
+        </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="results-section">
+        <h2>Recipe Results</h2>
+        <div id="results"></div>
+    </section>
+
+    <!-- FAVORITES -->
+    <section id="favorites-section">
+        <h2>Favorites ❤️</h2>
+        <div id="favorites"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Recipe Finder | Contact: example@email.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

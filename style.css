@@ -1,0 +1,51 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header, nav, footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: white;
+}
+
+nav a {
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+section {
+    padding: 20px;
+}
+
+/* Recipe Cards */
+.recipe {
+    background: white;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.recipe:hover {
+    transform: scale(1.02);
+}
+
+/* Button */
+button {
+    padding: 5px 10px;
+    margin-top: 5px;
+}
+
+/* Animation */
+.favorite-item {
+    background: lightyellow;
+    margin: 5px;
+    padding: 8px;
+    border-radius: 5px;
+}
